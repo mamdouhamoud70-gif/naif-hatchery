@@ -1,0 +1,31 @@
+body {
+  font-family: Arial;
+  background: #f5f6fa;
+  margin: 0;
+  padding: 20px;
+}
+header {
+  background: #6c5ce7;
+  color: white;
+  padding: 15px;
+}
+input, button {
+  padding: 10px;
+  margin: 5px;
+}
+ul {
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+}
+.login-page {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+.login-box {
+  background:white;
+  padding:30px;
+  border-radius:10px;
+}

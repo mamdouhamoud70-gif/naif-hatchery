@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>Naif Hatchery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>نايف هاتشري | Naif Hatchery</h2>
+  <button onclick="logout()">خروج</button>
+</header>
+
+<h3>المحطات</h3>
+<input id="stationName" placeholder="اسم المحطة">
+<button onclick="addStation()">إضافة</button>
+<ul id="stationList"></ul>
+
+<h3>الأدوية</h3>
+<input id="medName" placeholder="اسم الدواء">
+<input id="medQty" placeholder="الكمية">
+<button onclick="addMedicine()">إضافة</button>
+<ul id="medList"></ul>
+
+<h3>العمال</h3>
+<input id="workerFile" placeholder="رقم الملف">
+<input id="workerName" placeholder="الاسم">
+<button onclick="addWorker()">إضافة</button>
+<ul id="workerList"></ul>
+
+<script type="module" src="firebase.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
